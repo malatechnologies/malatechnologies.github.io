@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malatechnologies.github.io/sitemap.xml

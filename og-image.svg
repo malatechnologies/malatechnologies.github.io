@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/><circle cx="1050" cy="80" r="260" fill="#7c3aed" opacity=".25"/><circle cx="120" cy="600" r="240" fill="#06b6d4" opacity=".18"/>
+  <g transform="translate(100 200) scale(2.6)">
+  <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f46e5"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/>
+  </linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="url(#og)"/>
+  <path d="M15 45V20l17 17 17-17v25" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="15" cy="20" r="4.5" fill="#fff"/><circle cx="32" cy="37" r="4.5" fill="#fff"/><circle cx="49" cy="20" r="4.5" fill="#fff"/>
+  <circle cx="15" cy="45" r="3.2" fill="#c7d2fe"/><circle cx="49" cy="45" r="3.2" fill="#a5f3fc"/></g>
+  <text x="300" y="285" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="84" font-weight="800" fill="#fff">Mala Technologies</text>
+  <text x="304" y="350" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="34" font-weight="500" fill="#c7d2fe">Apps · Websites · Digital Marketing</text></svg>
